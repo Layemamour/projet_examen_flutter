@@ -13,3 +13,4 @@
 .externalNativeBuild
 .cxx
 local.properties
+"meteo_flutter/lib/utils/constants.dart" 
